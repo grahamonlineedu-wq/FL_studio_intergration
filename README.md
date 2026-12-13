@@ -1,4 +1,3 @@
-# fl-prompts
 # 🎹 Grahm's 'n' Melody
 
 **AI-Powered MIDI Generation Engine for FL Studio Producers**
