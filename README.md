@@ -50,3 +50,4 @@ https://fl-studio-intergration.vercel.app
 git clone https://github.com/grahamon1ineedu-wq/FL_studio_intergration.git
 cd FL_studio_intergration
 npm install
+
